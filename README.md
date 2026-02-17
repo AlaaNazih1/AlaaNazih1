@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Alaa Nazih
 
-<!--
-**AlaaNazih1/AlaaNazih1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Flutter Developer | Problem Solver  
+🎯 Focused on Clean Architecture & Performance Optimization  
+📍 Bani Suef, Egypt  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+Computer Science student passionate about building scalable and high-performance mobile applications using Flutter.  
+Strong analytical thinking, logical problem solving, and research skills.
+
+---
+
+## 🛠 Tech Stack
+- Flutter & Dart
+- Firebase
+- REST APIs
+- State Management (Provider,Cubit)
+- OOP & Data Structures
+- C++
+
+---
+
+## 📱 Featured Projects
+🔹 Fast Menu App – Food ordering mobile app  
+🔹 Todo App – Task management app  
+🔹 NTI Final Project  
+
+
+
+---
+
+## 📊 What I Focus On
+✔ Clean Code  
+✔ Scalable Architecture  
+✔ Performance Optimization  
+✔ UI/UX Precision  
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/alaanazih
+- Portfolio: https://flutter-pro-folio.base44.app/
+- Email: nzyhla227@gmail.com
+
